@@ -1,0 +1,29 @@
+﻿  dllmain.cpp
+  imgui.cpp
+  imgui_draw.cpp
+  imgui_tables.cpp
+  imgui_widgets.cpp
+E:\Helldivers2\deps\imgui\imgui_widgets.cpp(749,38): warning C4244: “参数”: 从“double”转换到“float”，可能丢失数据
+E:\Helldivers2\deps\imgui\imgui_widgets.cpp(752,38): warning C4244: “参数”: 从“double”转换到“float”，可能丢失数据
+E:\Helldivers2\deps\imgui\imgui_widgets.cpp(755,38): warning C4244: “参数”: 从“double”转换到“float”，可能丢失数据
+E:\Helldivers2\deps\imgui\imgui_widgets.cpp(758,38): warning C4244: “参数”: 从“double”转换到“float”，可能丢失数据
+E:\Helldivers2\deps\imgui\imgui_widgets.cpp(784,38): warning C4244: “参数”: 从“double”转换到“float”，可能丢失数据
+E:\Helldivers2\deps\imgui\imgui_widgets.cpp(787,38): warning C4244: “参数”: 从“double”转换到“float”，可能丢失数据
+E:\Helldivers2\deps\imgui\imgui_widgets.cpp(790,38): warning C4244: “参数”: 从“double”转换到“float”，可能丢失数据
+E:\Helldivers2\deps\imgui\imgui_widgets.cpp(821,41): warning C4244: “参数”: 从“double”转换到“float”，可能丢失数据
+E:\Helldivers2\deps\imgui\imgui_widgets.cpp(853,11): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+E:\Helldivers2\deps\imgui\imgui_widgets.cpp(854,12): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+E:\Helldivers2\deps\imgui\imgui_widgets.cpp(855,11): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+  imgui_impl_dx11.cpp
+  imgui_impl_win32.cpp
+  buffer.c
+  hook.c
+  trampoline.c
+  hde32.c
+  hde64.c
+  正在生成代码
+  Previous IPDB not found, fall back to full compilation.
+E:\Helldivers2\菜单函数.h(11882): warning C4715: “Load菜单外观Config”: 不是所有的控件路径都返回值
+  All 6394 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  已完成代码的生成
+  Helldivers2.vcxproj -> E:\Helldivers2\bin\Release\Helldivers2.dll

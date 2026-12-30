@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "E:\\Helldivers2\\obj\\Release\\菜单函数.obj",
+            "outputs": [
+                "E:\\Helldivers2\\obj\\Release\\菜单函数.h.obj.dt.module.json",
+                "E:\\Helldivers2\\obj\\Release\\菜单函数.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

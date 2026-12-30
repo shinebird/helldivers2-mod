@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "E:\\Helldivers2\\obj\\Release\\刷怪数据ID.obj",
+            "outputs": [
+                "E:\\Helldivers2\\obj\\Release\\刷怪数据ID.h.obj.dt.module.json",
+                "E:\\Helldivers2\\obj\\Release\\刷怪数据ID.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

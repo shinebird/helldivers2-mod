@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!-- ============================== -->
+  <!--         筛选器(文件夹)定义       -->
+  <!-- ============================== -->
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="MinHook">
+      <UniqueIdentifier>{A1111111-1111-1111-1111-111111111111}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="MinHook\源文件">
+      <UniqueIdentifier>{A2222222-2222-2222-2222-222222222222}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="MinHook\头文件">
+      <UniqueIdentifier>{A3333333-3333-3333-3333-333333333333}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ImGui">
+      <UniqueIdentifier>{B1111111-1111-1111-1111-111111111111}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ImGui\源文件">
+      <UniqueIdentifier>{B2222222-2222-2222-2222-222222222222}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ImGui\头文件">
+      <UniqueIdentifier>{B3333333-3333-3333-3333-333333333333}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="资源ID">
+      <UniqueIdentifier>{50f50ad0-fcf0-417f-8937-e0747e7ae519}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <!-- ============================== -->
+  <!--         源文件(.cpp / .c)       -->
+  <!-- ============================== -->
+  <ItemGroup>
+    <!-- 项目源文件 -->
+    <ClCompile Include="src\dllmain.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <!-- MinHook 源文件 -->
+    <ClCompile Include="deps\minhook\buffer.c">
+      <Filter>MinHook\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="deps\minhook\hook.c">
+      <Filter>MinHook\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="deps\minhook\trampoline.c">
+      <Filter>MinHook\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="deps\minhook\hde32.c">
+      <Filter>MinHook\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="deps\minhook\hde64.c">
+      <Filter>MinHook\源文件</Filter>
+    </ClCompile>
+    <!-- ImGui 源文件 -->
+    <ClCompile Include="deps\imgui\imgui.cpp">
+      <Filter>ImGui\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="deps\imgui\imgui_draw.cpp">
+      <Filter>ImGui\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="deps\imgui\imgui_tables.cpp">
+      <Filter>ImGui\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="deps\imgui\imgui_widgets.cpp">
+      <Filter>ImGui\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="deps\imgui\imgui_impl_dx11.cpp">
+      <Filter>ImGui\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="deps\imgui\imgui_impl_win32.cpp">
+      <Filter>ImGui\源文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <!-- ============================== -->
+  <!--           头文件(.h)            -->
+  <!-- ============================== -->
+  <ItemGroup>
+    <!-- MinHook 头文件 -->
+    <ClInclude Include="deps\minhook\MinHook.h">
+      <Filter>MinHook\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="deps\minhook\buffer.h">
+      <Filter>MinHook\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="deps\minhook\hde32.h">
+      <Filter>MinHook\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="deps\minhook\hde64.h">
+      <Filter>MinHook\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="deps\minhook\pstdint.h">
+      <Filter>MinHook\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="deps\minhook\table32.h">
+      <Filter>MinHook\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="deps\minhook\table64.h">
+      <Filter>MinHook\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="deps\minhook\trampoline.h">
+      <Filter>MinHook\头文件</Filter>
+    </ClInclude>
+    <!-- ImGui 头文件 -->
+    <ClInclude Include="deps\imgui\imconfig.h">
+      <Filter>ImGui\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="deps\imgui\imgui.h">
+      <Filter>ImGui\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="deps\imgui\imgui_internal.h">
+      <Filter>ImGui\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="deps\imgui\imgui_impl_dx11.h">
+      <Filter>ImGui\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="deps\imgui\imgui_impl_win32.h">
+      <Filter>ImGui\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="deps\imgui\imstb_rectpack.h">
+      <Filter>ImGui\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="deps\imgui\imstb_textedit.h">
+      <Filter>ImGui\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="deps\imgui\imstb_truetype.h">
+      <Filter>ImGui\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="工具函数.h" />
+    <ClInclude Include="游戏功能函数.h" />
+    <ClInclude Include="游戏偏移.h" />
+    <ClInclude Include="资源ID\库存哈希值.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\派系哈希值.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\物品哈希值.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\坐骑哈希值.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\附加节点ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\DSS飞鹰ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\DSS轰炸.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\HUD类型ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\包裹模型ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\爆炸ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\表面碰撞类型ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\策略ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\策略按钮ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\策略呼叫类型ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\策略类别.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\策略冷却类型ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\策略目标要求ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\策略图标ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\策略颜色ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\弹道ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\弹坑类型ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\敌人交换ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\弧光ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\火焰模版ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\激光ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\空投物品ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\来源类型ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\任务ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\伤害ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\生成位置ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\效果伤害类型ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\状态效果类型ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="菜单函数.h" />
+    <ClInclude Include="头文件.h" />
+    <ClInclude Include="主菜单.h" />
+    <ClInclude Include="全局变量.h" />
+    <ClInclude Include="DXHOOK.h" />
+    <ClInclude Include="资源ID\词条倍率ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\词条被动加成ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\词条类型ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\词条描述ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\词条名称ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\词条图标ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\词条修饰符ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\武器交换ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="武器配件类型ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="武器配件自定义ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="HashEntry.h" />
+    <ClInclude Include="生命组件质量ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="炮台属性ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="护盾修改ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="微调任务任务ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\星球修改ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="游戏功能页面ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="首页数值修改ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="任务编辑页面ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="刷怪数据ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\预加载包ID.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="资源ID\战备序列.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+    <ClInclude Include="保存配置.h">
+      <Filter>资源ID</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

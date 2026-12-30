@@ -1,0 +1,12 @@
+E:\Helldivers2\src\dllmain.cpp;E:\Helldivers2\obj\Debug\dllmain.obj
+E:\Helldivers2\deps\minhook\buffer.c;E:\Helldivers2\obj\Debug\buffer.obj
+E:\Helldivers2\deps\minhook\hook.c;E:\Helldivers2\obj\Debug\hook.obj
+E:\Helldivers2\deps\minhook\trampoline.c;E:\Helldivers2\obj\Debug\trampoline.obj
+E:\Helldivers2\deps\minhook\hde32.c;E:\Helldivers2\obj\Debug\hde32.obj
+E:\Helldivers2\deps\minhook\hde64.c;E:\Helldivers2\obj\Debug\hde64.obj
+E:\Helldivers2\deps\imgui\imgui.cpp;E:\Helldivers2\obj\Debug\imgui.obj
+E:\Helldivers2\deps\imgui\imgui_draw.cpp;E:\Helldivers2\obj\Debug\imgui_draw.obj
+E:\Helldivers2\deps\imgui\imgui_tables.cpp;E:\Helldivers2\obj\Debug\imgui_tables.obj
+E:\Helldivers2\deps\imgui\imgui_widgets.cpp;E:\Helldivers2\obj\Debug\imgui_widgets.obj
+E:\Helldivers2\deps\imgui\imgui_impl_dx11.cpp;E:\Helldivers2\obj\Debug\imgui_impl_dx11.obj
+E:\Helldivers2\deps\imgui\imgui_impl_win32.cpp;E:\Helldivers2\obj\Debug\imgui_impl_win32.obj

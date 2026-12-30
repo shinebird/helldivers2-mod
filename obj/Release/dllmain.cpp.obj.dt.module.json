@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "C:\\Users\\12512\\Desktop\\Work\\Helldivers2\\obj\\Release\\dllmain.obj",
+            "outputs": [
+                "C:\\Users\\12512\\Desktop\\Work\\Helldivers2\\obj\\Release\\dllmain.cpp.obj.dt.module.json",
+                "C:\\Users\\12512\\Desktop\\Work\\Helldivers2\\obj\\Release\\dllmain.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

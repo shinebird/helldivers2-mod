@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "E:\\Helldivers2\\obj\\Debug\\微调任务任务ID.obj",
+            "outputs": [
+                "E:\\Helldivers2\\obj\\Debug\\微调任务任务ID.h.obj.dt.module.json",
+                "E:\\Helldivers2\\obj\\Debug\\微调任务任务ID.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

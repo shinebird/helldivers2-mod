@@ -1,0 +1,62 @@
+#pragma once
+#include <string>
+#include <vector>
+static std::vector<HashEntry> 支援武器射速模式ID = {
+   { 0, "Player Only", "仅玩家武器" },
+   { 1, "Enemy Only", "仅敌人武器" },
+   { 2, "Force All", "全部强制" },
+};
+
+static std::vector<HashEntry> 支援武器噪声模版ID = {
+   { 0, "None", "无" },
+   { 1, "Toot", "嘟嘟" },
+   { 2, "Engine", "引擎" },
+   { 3, "EnemyWarning", "敌人警报" },
+   { 4, "GunshipWarning", "炮舰警报" },
+   { 5, "Footsteps", "脚步声" },
+   { 6, "Weapon_Small", "武器_小型" },
+   { 7, "Weapon_Medium", "武器_中型" },
+   { 8, "Weapon_Large", "武器_大型" },
+   { 9, "Weapon_Huge", "武器_巨型" },
+   { 10, "Supressor_Small", "消音器_小型" },
+   { 11, "Supressor_Medium", "消音器_中型" },
+   { 12, "Supressor_Large", "消音器_大型" },
+   { 13, "Supressor_Huge", "消音器_巨型" },
+   { 14, "Small_Explosion_Frag", "小型爆炸_破片" },
+   { 15, "Medium_Explosion_Vehicle", "中型爆炸_载具" },
+   { 16, "Large_Explosion_Orbital", "大型爆炸_轨道" },
+   { 17, "Huge_Explosion_Hellbomb", "巨型爆炸_地狱炸弹" },
+   { 18, "BeamHit", "光束命中" },
+   { 19, "ProjectileHit", "弹丸命中" },
+   { 20, "ProjectileHitSuppressed", "弹丸命中_消音" },
+   { 21, "Objective_Large_Frequent", "大型目标_频繁" },
+   { 22, "Objective_Large_Seldom", "大型目标_稀少" },
+   { 23, "Objective_Encounter", "目标_遭遇" },
+   { 24, "Objective_Flag", "目标_旗帜" },
+   { 25, "StratagemBeacon", "战略配备信标" },
+   { 26, "Extraction", "撤离" },
+   { 27, "CapitalTower", "首都塔" },
+   { 28, "Max", "最大值" },
+};
+
+static std::vector<HashEntry> 支援武器准星类型ID = {
+   { 0, "Default", "默认" },
+   { 1, "CrosshairNever", "准星_永不显示" },
+   { 2, "CrosshairAlways", "准星_始终显示" },
+   { 3, "CrosshairDamageIndicatorOnly", "准星_仅伤害指示器" },
+   { 4, "AssaultRifle", "突击步枪" },
+   { 5, "PumpShotgun", "泵动式霰弹枪" },
+   { 6, "AutoShotgun", "自动霰弹枪" },
+   { 7, "Pistol", "手枪" },
+   { 8, "Revolver", "左轮手枪" },
+   { 9, "Laser", "激光" },
+   { 10, "LaserCannon", "激光加农炮" },
+   { 11, "LaserPulseCannon", "激光脉冲加农炮" },
+   { 12, "PlasmaBlasterSpin", "等离子冲击枪_旋转" },
+   { 13, "PlasmaBlaster", "等离子冲击枪" },
+   { 14, "Railgun", "磁轨炮" },
+   { 16, "Javelin", "标枪" },
+   { 17, "Throwable", "投掷物" },
+   { 18, "Physgun", "物理枪" },
+   { 19, "None", "无" },
+};
